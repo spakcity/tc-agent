@@ -21,7 +21,7 @@ durability.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/spak2005/tc-agent.git
+git clone https://github.com/spakcity/tc-agent.git
 cd tc-agent
 npm install
 ```
